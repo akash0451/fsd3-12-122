@@ -21,3 +21,6 @@ state means update on page(html) of any thing like button click, validation erro
 - it returns two things: 
 1. a variable 
 2. a function
+
+# useEffects
+it is a function in react package that will automatically execute some code after page load. it also contains a dependency array that will tell how many time use effect will execute . if it is blank then execute only once.
